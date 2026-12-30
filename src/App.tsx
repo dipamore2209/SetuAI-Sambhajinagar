@@ -598,7 +598,8 @@ export default function App() {
     setMessages(m => [...m, { role: 'user', text: q }]);
     setBusy(true);
     try {
-      const r = await fetch('/api/parse-trip', {
+      const API_BASE = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '');
+      const r = await fetch(`${API_BASE}/api/parse-trip`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
