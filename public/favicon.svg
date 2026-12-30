@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="sai-grad" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#142D4E"/>
+      <stop offset="48%" stop-color="#2878F0"/>
+      <stop offset="100%" stop-color="#00BFA6"/>
+    </linearGradient>
+    <linearGradient id="sai-glow" x1="20" y1="18" x2="44" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#43D9E8"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <!-- Location pin geometric mark -->
+  <path d="M32 4C19.85 4 10 13.85 10 26C10 41.2 27.6 56.6 30.8 59.3C31.5 59.9 32.5 59.9 33.2 59.3C36.4 56.6 54 41.2 54 26C54 13.85 44.15 4 32 4Z" fill="url(#sai-grad)"/>
+  <!-- Intelligent connected road curve -->
+  <path d="M21 37C24 27 31 30 35 20C36.8 15.8 40 16.5 42 18.5" stroke="url(#sai-glow)" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M25 40C31 36 37 32 43 29" stroke="#A5F3FC" stroke-width="2" stroke-linecap="round" stroke-dasharray="2.5 3.5" opacity="0.9"/>
+  <!-- AI network nodes -->
+  <circle cx="21" cy="37" r="3.4" fill="#FFFFFF"/>
+  <circle cx="32.5" cy="24.5" r="3.8" fill="#43D9E8" stroke="#FFFFFF" stroke-width="1.6"/>
+  <circle cx="42.5" cy="18.5" r="3.2" fill="#FFFFFF"/>
+  <circle cx="43" cy="29" r="2.6" fill="#00BFA6" stroke="#FFFFFF" stroke-width="1.2"/>
+</svg>
